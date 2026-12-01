@@ -1,4 +1,6 @@
 // Saltwind — a pirate game entry for make.fun.
+// Rebuilt in a fresh session started after the competition opened
+// (30 Nov 17:00 WIB), so the entry's transcripts fall inside the window.
 // The game is this directory's game/ folder: plain static files a desktop
 // browser loads offline (game/index.html and its ES modules, no library and
 // no network request). This program hands it in: it copies game/ and
